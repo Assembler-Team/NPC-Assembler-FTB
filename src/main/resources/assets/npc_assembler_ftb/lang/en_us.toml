@@ -1,0 +1,37 @@
+[npc_assembler_ftb.npc_category]
+ftb = "FTB Quests"
+
+[npc_assembler_ftb.npc_block]
+if_quest_completed = "If quest completed"
+complete_quest = "Complete quest"
+quest_completed_value = "If quest completed"
+
+[npc_assembler_ftb.editor.branch]
+quest_completed = "Completed"
+quest_not_completed = "Not completed"
+
+[npc_assembler_ftb.editor.quest]
+id = "Quest ID"
+hint = "e.g. 1A2B3C4D5E6F7A8B"
+pick = "Choose a quest..."
+pick_title = "Choose a quest"
+no_quest = "No quest chosen"
+unknown = "Unknown quest ID"
+not_loaded = "Quests are not loaded: join a world with FTB Quests to see them."
+line = "Quest"
+external = "The quest ID comes from the Text value block in its hole on the block."
+id_help = "You can also right click a quest, task, or chapter to copy and paste the ID"
+
+[npc_assembler_ftb.editor.complete_quest]
+notify = "Show the completion toast"
+notify_line = "Toast"
+help = "Completes the quest for the player's whole team, as if they had finished its tasks: the toast, rewards and unlocked quests work as usual."
+
+[npc_assembler_ftb.editor.quest_completed]
+inline = "has completed quest"
+summary = "Completed %s"
+help = "True when the player's team has completed the quest (a quest, task or chapter ID). Use it in an If block or any Logic hole."
+
+[npc_assembler_ftb.editor.picker]
+search = "Search..."
+nothing = "Nothing found"

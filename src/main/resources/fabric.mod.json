@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "${id}",
+  "version": "${version}",
+  "name": "${name}",
+  "description": "NPC Assembler addon to integrate with FTB Quests",
+  "authors": [
+    {
+      "name": "To0pa",
+      "contact": {
+        "homepage": "https://to0pa.net/"
+      }
+    }
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "mixins": [
+    "npc_assembler_ftb.mixins.json",
+    {
+      "config": "npc_assembler_ftb.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "accessWidener": "npc_assembler_ftb.ct",
+  "depends": {
+    "fabricloader": ">=0.17",
+    "minecraft": "${minecraft}",
+    "npc_assembler": "*",
+    "ftbquests": "*"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "net.to0pa.npc_assembler_ftb.client.mixin",
+  "compatibilityLevel": "${java}",
+  "client": [
+    "ItemPopupMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixinextras": {
+    "minVersion": "0.5.5"
+  }
+}
