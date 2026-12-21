@@ -1,6 +1,6 @@
 package net.to0pa.npc_assembler_ftb.client;
 
-import com.macuguita.mod_assembler.client.api.render.ImGuiCanvas;
+import com.macuguita.assembler_core.client.api.render.ImGuiCanvas;
 import dev.ftb.mods.ftblibrary.icon.Color4I;
 import dev.ftb.mods.ftbquests.client.ClientQuestFile;
 import dev.ftb.mods.ftbquests.quest.QuestObject;

@@ -1,14 +1,14 @@
 package net.to0pa.npc_assembler_ftb.client.ui;
 
-import com.macuguita.mod_assembler.client.api.ImGuiScaling;
-import com.macuguita.mod_assembler.client.api.ImGuiScreen;
-import com.macuguita.mod_assembler.client.api.anim.SmoothScroll;
-import com.macuguita.mod_assembler.client.api.render.ImGuiCanvas;
-import com.macuguita.mod_assembler.client.api.render.ImGuiText;
-import com.macuguita.mod_assembler.client.api.theme.ImGuiTheme;
-import com.macuguita.mod_assembler.client.api.widget.ImGuiButton;
-import com.macuguita.mod_assembler.client.api.widget.ImGuiPanel;
-import com.macuguita.mod_assembler.client.api.widget.ImGuiWidgets;
+import com.macuguita.assembler_core.client.api.ImGuiScaling;
+import com.macuguita.assembler_core.client.api.ImGuiScreen;
+import com.macuguita.assembler_core.client.api.anim.SmoothScroll;
+import com.macuguita.assembler_core.client.api.render.ImGuiCanvas;
+import com.macuguita.assembler_core.client.api.render.ImGuiText;
+import com.macuguita.assembler_core.client.api.theme.ImGuiTheme;
+import com.macuguita.assembler_core.client.api.widget.ImGuiButton;
+import com.macuguita.assembler_core.client.api.widget.ImGuiPanel;
+import com.macuguita.assembler_core.client.api.widget.ImGuiWidgets;
 import dev.ftb.mods.ftbquests.client.ClientQuestFile;
 import dev.ftb.mods.ftbquests.quest.Chapter;
 import dev.ftb.mods.ftbquests.quest.Quest;

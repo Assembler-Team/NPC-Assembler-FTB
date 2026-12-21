@@ -72,12 +72,8 @@ gradle.lifecycle.beforeProject {
             )
             filter {
                 includeGroup("com.macuguita")
+                includeGroup("net.to0pa")
             }
-        }
-        // NPC Assembler: only the local build. The dev's Maven still serves the OLD 0.0.3 (no api.block package).
-        exclusiveContent {
-            forRepository { mavenLocal() }
-            filter { includeGroup("net.to0pa") }
         }
     }
 }
