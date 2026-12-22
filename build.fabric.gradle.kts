@@ -195,16 +195,16 @@ publishMods {
         projectId = sc.properties["publish.modrinth_id"]
         accessToken = modrinthToken
         minecraftVersions.addAll(compatibleVersions)
-        requires("fabric-api", "ftb-quests")
+        requires("fabric-api", "npc-assembler")
     }
 
     if (publishCf) curseforge {
         projectId = sc.properties["publish.curseforge_id"]
         accessToken = curseforgeToken
         minecraftVersions.addAll(compatibleVersions)
+        requires("fabric-api", "ftb-quests-fabric", "npc-assembler")
         client = true
         server = true
-        requires("fabric-api", "ftb-quests-fabric")
     }
 
     if (publishRelease) github {

@@ -181,13 +181,14 @@ publishMods {
         projectId = sc.properties["publish.modrinth_id"]
         accessToken = modrinthToken
         minecraftVersions.addAll(compatibleVersions)
-        requires("ftb-quests")
+        requires("npc-assembler")
     }
 
     if (publishCf) curseforge {
         projectId = sc.properties["publish.curseforge_id"]
         accessToken = curseforgeToken
         minecraftVersions.addAll(compatibleVersions)
+        requires("ftb-quests", "npc-assembler")
         client = true
         server = true
     }
