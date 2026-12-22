@@ -32,8 +32,8 @@ dependencies {
     // NPC Assembler from mavenLocal (publishToMavenLocal in the NPC Assembler workspace), and its UI library
     modImplementation("net.to0pa:npc_assembler-forge:${sc.properties["deps.npc_assembler_version"]}") { isTransitive = false }
     modImplementation("com.macuguita:assembler_core-forge:${sc.properties["deps.assembler_core"]}")
-    // LegacyForge's reobf variants leave out mod_assembler's api dependencies (it bundles them at runtime), like in NPC Assembler
-    compileOnly("io.github.spair:imgui-java-binding:1.90.0") { isTransitive = false }
+    // ModDevGradle leaves out the dependencies of mod* dependencies, so those of Assembler Core have to be repeated
+    compileOnly("com.macuguita:assembler-imgui-binding:1.90.0+assembler.1") { isTransitive = false }
 
     // FTB Quests and the mods it needs (FTB Library, FTB Teams, Architectury API)
     modImplementation("dev.ftb.mods:ftb-quests-forge:${sc.properties["deps.ftb_quests_version"]}") { isTransitive = false }

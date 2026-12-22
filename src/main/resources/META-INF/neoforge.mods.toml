@@ -30,7 +30,7 @@ side = "BOTH"
 [[dependencies.${id}]]
 modId = "npc_assembler"
 type = "required"
-versionRange = "*"
+versionRange = "[1.1.0,)"
 ordering = "NONE"
 side = "BOTH"
 

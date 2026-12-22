@@ -58,6 +58,8 @@ gradle.lifecycle.beforeProject {
         strictMaven("https://www.cursemaven.com", "CurseForge", "curse.maven")
         strictMaven("https://api.modrinth.com/maven", "Modrinth", "maven.modrinth")
         strictMaven("https://maven.kikugie.dev/snapshots", "KikuGie Snapshots", "dev.kikugie.fletching-table")
+        // Kaleido config, which NPC Assembler depends on
+        strictMaven("https://repo.sleeping.town", "Sleeping town", "folk.sisby")
         strictMaven("https://maven.ftb.dev/releases", "FTB", "dev.ftb.mods")
         strictMaven("https://maven.architectury.dev", "Architectury", "dev.architectury")
         // maven.fabricmc.net mirrors teamreborn:energy (maven.teamreborn.dev is unreliable)

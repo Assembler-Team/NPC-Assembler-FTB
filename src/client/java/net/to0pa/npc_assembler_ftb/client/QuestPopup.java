@@ -1,11 +1,11 @@
 package net.to0pa.npc_assembler_ftb.client;
 
 import com.macuguita.assembler_core.client.api.render.ImGuiCanvas;
+import com.macuguita.imgui.ImDrawList;
 import dev.ftb.mods.ftblibrary.icon.Color4I;
 import dev.ftb.mods.ftbquests.client.ClientQuestFile;
 import dev.ftb.mods.ftbquests.quest.QuestObject;
 import dev.ftb.mods.ftbquests.quest.theme.property.ThemeProperties;
-import imgui.ImDrawList;
 import net.minecraft.resources.ResourceLocation;
 import net.to0pa.npc_assembler.api.value.ItemSpec;
 import net.to0pa.npc_assembler.client.PlatformClient;

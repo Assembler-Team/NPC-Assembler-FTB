@@ -1,8 +1,8 @@
 package net.to0pa.npc_assembler_ftb.client.mixin;
 
 import com.llamalad7.mixinextras.sugar.Local;
+import com.macuguita.imgui.ImDrawList;
 import dev.kikugie.fletching_table.mixin.MixinEnvironment;
-import imgui.ImDrawList;
 import net.minecraft.resources.ResourceLocation;
 import net.to0pa.npc_assembler.client.impl.dialog.ItemPopup;
 import net.to0pa.npc_assembler.impl.network.clientbound.ClientboundItemPopup;
@@ -39,7 +39,7 @@ public abstract class ItemPopupMixin {
 
     // right before the popup's clip rect is taken away (the first one: the finally block is copied for exceptions),
     // so the shape slides in with the popup and hides behind the dialog frame like the item
-    @Inject(method = "render", at = @At(value = "INVOKE", target = "Limgui/ImDrawList;popClipRect()V", ordinal = 0))
+    @Inject(method = "render", at = @At(value = "INVOKE", target = "Lcom/macuguita/imgui/ImDrawList;popClipRect()V", ordinal = 0))
     private static void npc_assembler_ftb$drawQuestShape(ImDrawList drawList, Theme theme, float boxX, float boxY, float alpha,
                                                          CallbackInfo ci, @Local(name = "unit") float unit,
                                                          @Local(name = "x") float x, @Local(name = "y") float y) {

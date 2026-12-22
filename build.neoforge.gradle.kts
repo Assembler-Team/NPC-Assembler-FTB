@@ -25,8 +25,7 @@ val compatibleVersions: List<String> = sc.properties.rawOrNull("mod", "mc_releas
 
 dependencies {
     // NPC Assembler from mavenLocal (publishToMavenLocal in the NPC Assembler workspace), and its UI library
-    implementation("net.to0pa:npc_assembler-neoforge:${sc.properties["deps.npc_assembler_version"]}") { isTransitive = false }
-    implementation("com.macuguita:assembler_core-neoforge:${sc.properties["deps.assembler_core"]}")
+    implementation("net.to0pa:npc_assembler-neoforge:${sc.properties["deps.npc_assembler_version"]}")
 
     // FTB Quests and the mods it needs (FTB Library, FTB Teams, Architectury API)
     implementation("dev.ftb.mods:ftb-quests-neoforge:${sc.properties["deps.ftb_quests_version"]}") { isTransitive = false }

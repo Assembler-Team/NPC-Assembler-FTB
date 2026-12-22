@@ -2,11 +2,12 @@
 mod.id = "npc_assembler_ftb"
 mod.name = "NPC Assembler: FTB"
 mod.group = "net.to0pa"
-mod.version = "1.0.0"
+mod.version = "1.1.0"
 
 publish.status = "stable"
 publish.dry_run = false
-publish.modrinth = true
+# Off until Modrinth accepts the project; set the real modrinth_id when turning it back on
+publish.modrinth = false
 publish.modrinth_id = "AAAAAAAA"
 publish.curseforge = true
 publish.curseforge_id = "1848909"
@@ -23,8 +24,8 @@ deps.mixinextras = "0.5.5"
 ["1.21.1"]
 # List of releases to be marked compatible on Modrinth/Curseforge
 mod.mc_releases = ["1.21.1"]
-deps.npc_assembler_version = "1.0.0+1.21.1"
-deps.assembler_core = "0.1.6+1.21.1"
+deps.npc_assembler_version = "1.1.0+1.21.1"
+deps.assembler_core = "1.0.0+1.21.1"
 # FTB mods for 1.21.1 (https://maven.ftb.dev/releases/dev/ftb/mods/)
 deps.ftb_quests_version = "2101.1.39"
 deps.ftb_library_version = "2101.1.40"
@@ -49,8 +50,8 @@ deps.neo_loader = "21.1.268"
 mod.mc_releases = ["1.20.1"]
 # pack.mcmeta pack_format
 mod.pack_format = "15"
-deps.npc_assembler_version = "1.0.0+1.20.1"
-deps.assembler_core = "0.1.6+1.20.1"
+deps.npc_assembler_version = "1.1.0+1.20.1"
+deps.assembler_core = "1.0.0+1.20.1"
 # FTB mods for 1.20.1 (https://maven.ftb.dev/releases/dev/ftb/mods/)
 deps.ftb_quests_version = "2001.4.22"
 deps.ftb_library_version = "2001.2.13"

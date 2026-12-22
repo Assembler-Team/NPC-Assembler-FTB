@@ -106,8 +106,7 @@ dependencies {
     )
     fapi("fabric-data-generation-api-v1")
     // NPC Assembler from mavenLocal (publishToMavenLocal in the NPC Assembler workspace), and its UI library
-    modImplementation("net.to0pa:npc_assembler-fabric:${sc.properties["deps.npc_assembler_version"]}") { isTransitive = false }
-    modImplementation("com.macuguita:assembler_core-fabric:${sc.properties["deps.assembler_core"]}")
+    modImplementation("net.to0pa:npc_assembler-fabric:${sc.properties["deps.npc_assembler_version"]}")
 
     modLocalRuntime("net.fabricmc.fabric-api:fabric-api:${sc.properties["deps.fabric_api"]}")
 
